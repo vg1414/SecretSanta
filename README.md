@@ -12,6 +12,7 @@ En julig Secret Santa-sida i tomteverkstadsstil, för cirka 8–15 personer. Var
 - **Uppdragskort** med vaxsigill efter dragningen. Nästa gång man loggar in visas kortet direkt, men animationen kan spelas upp igen.
 - **Infoskyltar:** budget, datum, plats och ett valfritt meddelande.
 - **Atmosfär:** snöfall, en blinkande ljusslinga, en gungande träskylt och ljud som skapas direkt i webbläsaren (kan stängas av med 🔔).
+- **Push till Davids mobil (ntfy):** en notis när någon loggar in och varje gång någon öppnar sitt paket. Bara namnet skickas, aldrig vem man fått. Ämnet står i `index.html` och i KONTON.md. Inga notiser skickas i demoläge.
 - **Undantag:** par som inte får dra varandra. Man kan också välja att inga två personer får varandra.
 
 ## Så fungerar det (ingen server)

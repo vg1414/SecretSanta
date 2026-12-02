@@ -11,3 +11,6 @@
 
 ## 2026-12-02 (riktig lottning)
 - Den riktiga lottningen för 10 deltagare är uppladdad (ersätter demon). Budget, datum och plats är ifyllda.
+
+## 2026-12-02 (notiser)
+- Push via ntfy till Davids mobil när någon loggar in och varje gång någon öppnar sitt paket. Bara namn skickas, aldrig resultat.

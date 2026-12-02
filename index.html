@@ -357,6 +357,15 @@ footer{position:relative;z-index:3;text-align:center;padding:20px 0 70px;font-si
 'use strict';
 const $ = (s) => document.querySelector(s);
 const DATA = window.SANTA_DATA || null;
+
+/* Push till Davids mobil via ntfy. Skickar bara namn – aldrig vem man fått. */
+const NTFY_TOPIC = 'hemligatomten-8ONS4m9yX8GWhMcQ';
+function notify(title, message) {
+  if (!DATA || DATA.demo) return;
+  try {
+    fetch('https://ntfy.sh/', { method: 'POST', keepalive: true, body: JSON.stringify({ topic: NTFY_TOPIC, title, message, tags: ['christmas_tree'] }) }).catch(() => {});
+  } catch (e) {}
+}
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const T = RM ? 0.5 : 1; // tidsfaktor
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms * T));
@@ -613,6 +622,7 @@ async function check() {
     await new Promise((r) => setTimeout(r, 450));
     closeSheet();
     const seen = localStorage.getItem('santa-seen:' + p.name) === '1';
+    notify('🔑 ' + p.name + ' har loggat in', seen ? p.name + ' tittade på sitt uppdrag igen.' : p.name + ' skrev rätt kod och dragningen startar.');
     if (seen) showMission(p.name, res.to, true);
     else { currentWrap && currentWrap.classList.add('picked'); await new Promise((r) => setTimeout(r, 350)); runDraw(p.name, res.to); }
   } catch (err) {
@@ -837,6 +847,8 @@ async function runDraw(me, to) {
   Confetti.burst(r2.left + r2.width / 2, r2.top + r2.height / 2, 60, 600, Math.PI * 2);
   Sound.sparkle();
   stageResult = { me, to };
+  const again = localStorage.getItem('santa-seen:' + me) === '1';
+  notify('🎁 ' + me + ' har öppnat sitt paket' + (again ? ' (igen)' : ''), again ? me + ' spelade upp dragningen en gång till.' : me + ' har sett vem hen ska ge en klapp till.');
   localStorage.setItem('santa-seen:' + me, '1');
   $('#revealInfo').textContent = EV.budget ? `Budget: ${EV.budget}${EV.date ? ' · ' + fmtDate(EV.date) : ''}` : '';
   await sleep(900);
