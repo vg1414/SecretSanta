@@ -8,3 +8,6 @@
 ## 2026-12-02 (säkerhetsfix)
 - Krypterade resultat fylls nu ut till fast längd. Tidigare avslöjade längden hur långt mottagarens namn var. **En lottning gjord före fixen måste göras om.**
 - Versionsnummer på skriptfilerna så att webbläsare hämtar den nya koden.
+
+## 2026-12-02 (riktig lottning)
+- Den riktiga lottningen för 10 deltagare är uppladdad (ersätter demon). Budget, datum och plats är ifyllda.

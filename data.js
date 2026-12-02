@@ -1,76 +1,75 @@
-/* DEMO – alla koder är 1234. Ersätt med data.js från admin.html. */
+/* Skapad av admin.html 2026-12-02 10:59 – innehåller bara krypterade resultat. */
 window.SANTA_DATA = {
  "title": "Hemliga Tomten",
- "demo": true,
+ "event": {
+  "subtitle": "",
+  "budget": "200–300 kr",
+  "date": "2026-12-24T16:00",
+  "place": "Hemma hos Emma & David",
+  "note": ""
+ },
  "version": 1,
  "iterations": 300000,
- "event": {
-  "subtitle": "Tomteverkstaden · 2026",
-  "budget": "300 kr",
-  "date": "2026-12-23T18:00",
-  "place": "Hemma hos mormor",
-  "note": "Glögg och pepparkakor bjuder tomten på!"
- },
  "people": [
   {
-   "name": "Anna",
-   "salt": "C8TiQrryjf761FkRhEo4IA==",
-   "iv": "4SiWoAsvF4D6mgES",
-   "ct": "cUWBHFSv7DtZafPHzQK/oBpepTKTaIh+UHRvlDpb88a3hyDgk35mKBV/f42azlFwxdMuqj8RIHHUWkdwm/ME2atbGAdSeflB94ArV/ZsNv95+0Py7CZQpCPrFrPi8Nhe05UZSJJBDId05YKVn0CUhSE6wfIH3mQ0lNXY5EFfnKipI3StigQhBwlubliglxTD"
-  },
-  {
-   "name": "Björn",
-   "salt": "uSmuIZ0tmv/p4EMaYWGLbw==",
-   "iv": "/QFrWwfe851opGjr",
-   "ct": "ft73U7HkBKqDdjH8E3gBG+zR9iFfJ/VTQKf3jkP9Q/iJ9RV3FdG/shq4/cs8LdR9bvJnSspL0MUZqgPFFda4YYD9oXKrcFIta7kLhfccNjqVyTYWdyyOCZ4oSGwjK75xE/VN9PGoim0Gg12Cfa3LQZREg+Djg/Qot8BLBhqdSKbiDlKZ/rFuf4OwepE4a7rZ"
-  },
-  {
-   "name": "Clara",
-   "salt": "S4wtlbic+fpeOt/6aNxiCA==",
-   "iv": "WnawI5t7mnnvRy+H",
-   "ct": "hAttCqN4dBf89xYOMiJam0obO0uSAhM7GB6t5yA33QrdMvSsWqbJ3IDs0B6XuZGUKNzFbZOVgoxKc//CZyQQ6kM3NW+EGMtmPGWJdUJkN1WkLPqAZ60qis0YPiown+ba8nM7aKComeSvCelKgDkG3gDDlcVjvuQu9us5vX98byzXRXgw0mR/MC8epIvDGLpv"
-  },
-  {
    "name": "David",
-   "salt": "3tkRWZQ4nqxyBUG8NVavMA==",
-   "iv": "Zq+/e9m1gY5fxf4g",
-   "ct": "to3FJPisnMhTVdPZLuu41SN18aF1nOuek4LLYbKsqNZ8Y8OosxyCsWcP05SW7MUifT9zLTAlmNcLG64QAOx8Oj/9pwGp0SYHLlvWvyBEhoRsyhOjlIE9Yr32nI6qayIpDJneBa8U24txo/UDTGJ9yIp3KKCkZR3tdWy0nKHqCzyRsCWTutMshCiOLtVoOBNP"
+   "salt": "I2jZ+G0RhukbHtuReEbpzg==",
+   "iv": "KXjjjynoxyUIpFLO",
+   "ct": "laJA1qMMUkPXZLO/evRdfpchbk9G31IxDV6Cj6aOPz+VEqbmWHf8Z2k98qRl6d0S+SBo0F/1LgkzbAI/B6Tm26ODgMNzH+yYn1HCZw2R844yUj7yQppwHcFYMGSgUONbZkPXVQgpjH9BDgNbkPyalZD8MzhwlUdibrMi1h1Z+aX1tCaJovuIUbJ/MzE0tC4O"
   },
   {
-   "name": "Elsa",
-   "salt": "9MzZYefyFgmg5mK1cZ6ujw==",
-   "iv": "2do2702nucd/aaa/",
-   "ct": "5FSJ4DwtzUVDT+k/XjxV95YtJ3izY8d0zETdJsHiH9T65CE718vbmIm7+ZTwTpblkXGOLAZMiNntfiuThz9PgUY1vr17SsURCplwdUhMoDY/neHLlQU5IqLoZDuonupVLMhLmKqJ/cuExTDZ9D6oxrnoarfZqdv5Yj9UpTRYmiDV9u28hVGTjIePQOVJqUXs"
+   "name": "Edward",
+   "salt": "Bb1cccep3SGV6eKOwEfjFA==",
+   "iv": "cAXtZcHcJJKYz9fV",
+   "ct": "xgQqhFAYpSl3ZqiFAgLykpWj1W4Xy7Hw6q+rhkJsebQeX5ZzHBlQiVeF2IRBqnpOArkrUt+qwgd84WBQU7sz8rt0Z0SmMrHZm/lcqvnjRkelKYRzIWC/KFJzSdiyIcogi8Go8Ka4QoRuFb8o7BYy/M+j/hQT904r+UJacI5FFm/aRlE4s9iBR7w46cZG9EJZ"
   },
   {
-   "name": "Filip",
-   "salt": "pqlkj/rnnHu0pO955vfulA==",
-   "iv": "Ux2V01m93OAgg7kL",
-   "ct": "hm0uilM9OKSs7grpKgJujw8eg9qU2Metyv4aOReJZ+7vE7S0murR6uLOhUvQozpYjj0DEl/+XbAaX6YlA5Qjj62Po69NAj9sNTB54LRHi+GEhZHrWxWxJY12C5DWNpI46M2ehGzyouuwdk/m0/Cjv4SUF6xF+CmbWGpm87qw47gFNs1KahG0iyiuFOrz25jT"
+   "name": "Emma",
+   "salt": "Kr91t3WX2t+9qly4XQc8wQ==",
+   "iv": "htJEsrI4LWDJBQHV",
+   "ct": "o1lYHWl6bMSaxKOeTVsGLveRWJpKQuszZi1CtMO4PzOoNpj9+nDjyI7m1UihvBGg2ebOmL57HFUj0Y0Ux8rvGL7hz/wqTC+350/EUZHZ0V9e297sF/scDY0fOqPefW7EXCmLXQDDcQuUGISnFvEDjtZyfFFZutxAI3tvmK/+IcaaOjWes8aeTus8KOimLt/d"
   },
   {
-   "name": "Greta",
-   "salt": "rvA9bQDy+EJS81vFt0CAug==",
-   "iv": "PTLFG80TrKUlfYz2",
-   "ct": "Gk8916ONU+0VJdOrU+K3u4N68mo+elmdWxIl4juggxtz2lZNtytUkmfQiUE3ga6FPGj9ovn0/IKvYMCvud+yH44v6Q8gYvaaAYZtkW7+cQ8u5O8d+EX5h6AlO+PI2hEnp/cJHPg/mVKSj4DOMNGwPzjLlO3XdDS2gX6fhTOlPKycsOc9gEFYONU+hfDCFyM5"
+   "name": "Gun",
+   "salt": "mR/ooaAXq3CT6hLy0MjwqA==",
+   "iv": "wuE7q5TG9tUmzPsK",
+   "ct": "+UAZ7MGgKgNGvT/nPj8yTsDAaUaAyMZWA0vaAnLNsWp4k+xve4ZK+0MEc+7lzL399n1XpRyVvq6YnOU/tvnLTC26VQIrNpyTIgnWVmiDy02V7AyuE1o7jgKBYuwR4xipjOC4mayXxdeRBekNGAWQRMKgUatlPPhjx7fXddjPGvQpcnlCX+ptFxW03+Fxuyij"
   },
   {
-   "name": "Hugo",
-   "salt": "nIUZMM7cpK2FIFHaJ7hy2Q==",
-   "iv": "4N/uW1MP3M6HXm3v",
-   "ct": "qY2wTyIClieBOujqZ9PtwcuP1G6bqN4miqdNbMXu/Vi5eVzD8OnEhf/bVQW0VAwVoIe616zzbjLAQP889q8DGw7lUt/k2kOii2gLw5LwnlT5wOvj0GU0E260++84oMYZst+EoF0buToY4u7hi2ZmjkjgBltBkdy1DbIzoBg5ZE1GoZ9eIxZzYSES0rD5iCjN"
+   "name": "Gunnar",
+   "salt": "wW+6sLCaxI1HiMqGM4YbDQ==",
+   "iv": "mxHqnYgZzzJRma1w",
+   "ct": "d6NZGOxWaSRFSFX9Pi4kPP9i7iRc60eOtGZ0zBfvwqMVv62jE4MKssUzvT/5U7OT5FSGd3x4u8t1Qs1oUV/9OS1KNNh/U4WPPboGlFpFy/0zVQR/Px+lRDU9ZH/r6YBVgwbzT5sUvg1ya3p3cLudtF3Ltc8lF2CH1QzMJ4jRY7FBx5CXP/QqjyzHPSI4T2aK"
   },
   {
-   "name": "Ida",
-   "salt": "e5/YEzKLp1B71Nfs30xrNA==",
-   "iv": "0T6eWESx3ISSSsnx",
-   "ct": "39irlby5p8jwQ9YveU0VpHmHz/B/QBr0SbjV4krc++/zSk7gaZe3BzjSSNWeQFTHUzm5PNXpAhKl/XOuFwjJk3rUsw5fVsaocnlc5YdwfZSUWMj5L2gYuc6pZAJAaxa9W7lH+4HMNw5VLDk3kUHNjPv1qO8St3RifF4qplSdCu2cMZNtUF7BFDU3z0qglcrc"
+   "name": "Hanna",
+   "salt": "uZyzYlkpFIbMw38+aejXfQ==",
+   "iv": "+32ROSYoo80UNHHb",
+   "ct": "lJvFGeeIlrGw33YWoCBsC6yW1wtZ1GxKdyFFuEFL/anwatw+wGx6xjM1Q1fajJlkSCe4uVa2Wr8Lc+sO41/iWgHbwd2YiW5Ml1c0FyX9N7MXYC8P6HG0X9ssgb91kZp/sZnXU7afWgsqmKM/OKrAZIghgQBUT3N7yb7/4GG+38wggk4xBIUYIdQYDZlIVK+p"
   },
   {
    "name": "Johan",
-   "salt": "9QrF5m2kmvjmPaVQ3cwa2w==",
-   "iv": "zy1L+2jp6rZbZMTZ",
-   "ct": "fkfZoR4RqIw8mPOca5ji2yBLVKeZEebmjFPDigZDMhvLkRL013PvM/+glVURYrjG6Z0lYs2LvYmtM1c7xbIt0i/K3CqEezY2TnUr7HvWbrVYW+6IY9znfCrjTVlBzp+ls5TVlVjyUbu3YRYIooeweHrBAu/zeExWAR10jinBiNSDLGRLBl1Piag1BGURieZs"
+   "salt": "RxIqxg6dk/uV2rDRLT486Q==",
+   "iv": "TKYEABHvY5o97oFK",
+   "ct": "sznItWvZZfP3/ApVaJBf7hfKztqkVxtGVU88NWO0oIslnmrjre6vS673kDUsqZEo6Z0ZxqjhjhZH9hmVb1l94DT3FHfC+H6YAwsuJUIFX+c59E1QKxr4VPQUPV+PtAjaphrprTw/Two3PmZuwYEjWIiY6L2YrmPrnCu/0rPNmXexXJ2WhnjBQiryReiy2COn"
+  },
+  {
+   "name": "Marianna",
+   "salt": "q3nikwqDSUy2kGXsHcfNvg==",
+   "iv": "s3y6waUCR3dl3d7W",
+   "ct": "awl8gzgivUrz/tJKIJ64Mk8m/KrJ20FUkMt3pFVHL/fPDIQiRvuraBuApdFx/fXj+Y3qwOgqXDtD6tfC8HOIAczaVnMPhO/FAMqdCmFeVWIjObC9eV6j8kCMbRzeC5ajA9MJHwSpyyG8p2MZgJZEVZf+P2qsofifdFrLOxktIFFTbz3Q3hnuaat3QJSnCkPN"
+  },
+  {
+   "name": "Pontus",
+   "salt": "jYCFLTQYKF1gzwjkJ1C7Wg==",
+   "iv": "/TEtzePcR9oer2aj",
+   "ct": "s5dG9GzehTJ0XYIBqvpnadvfpbh8dW3wLkfAQMfzPT4Flx2dEvzK0g2UUzZVv0rVxScq+YAYcS/FIz/6VYqP4BzNJykMwQPPilW6d71xptlWeKXu4Ofgnz7/e0VfSDzHE78879kwRzp7Ss6pbtOFbv+WWxD1AyJyv3UcZZsc6IV0RM9Ibq+mjCGprBqpYX2j"
+  },
+  {
+   "name": "Wilma",
+   "salt": "yl7xkLJuuvDjHv6ztVr8Rg==",
+   "iv": "l0E26fyI8hlbOH7x",
+   "ct": "I5yXjOiyZ2J8+yEAE3f4UkVha23wy0E4gMKwkg1pI6dZqBeYFPaSrjfxfsGmaf2u4tYHsyCUqCaTHD2nUE2Vy+Od/Sk0DSUxJvYCi4+8MRYgVyVT+q6f7lQCTjBjSJvN+J3yVB2JCRfKEHf4pdDNyXMlZJYlvN0Te+vHZaDCjHp4Tg2EBRwLwcnUuyn5nip8"
   }
  ]
 };
