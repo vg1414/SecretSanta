@@ -14,6 +14,7 @@
     return btoa(s);
   };
   const fromB64 = (b64) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+  const PAD = 128; // bytes
   const norm = (name) => name.normalize('NFC').trim().toLowerCase();
 
   async function deriveKey(pin, name, salt, iterations) {
@@ -31,7 +32,12 @@
     const salt = g.crypto.getRandomValues(new Uint8Array(16));
     const iv = g.crypto.getRandomValues(new Uint8Array(12));
     const key = await deriveKey(pin, name, salt, iterations);
-    const ct = await subtle.encrypt({ name: 'AES-GCM', iv }, key, enc.encode(JSON.stringify(payload)));
+    // Fyll ut till fast längd så att den krypterade textens längd inte avslöjar namnets längd.
+    const raw = enc.encode(JSON.stringify(payload));
+    if (raw.length > PAD) throw new Error('För långt namn');
+    const padded = new Uint8Array(PAD).fill(32); // mellanslag – ofarligt i JSON
+    padded.set(raw);
+    const ct = await subtle.encrypt({ name: 'AES-GCM', iv }, key, padded);
     return { name, salt: toB64(salt), iv: toB64(iv), ct: toB64(ct) };
   }
 
