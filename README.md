@@ -15,6 +15,17 @@ En julig Secret Santa-sida i tomteverkstadsstil, för cirka 8–15 personer. Var
 - **Push till Davids mobil (ntfy):** en notis när någon loggar in och varje gång någon öppnar sitt paket. Bara namnet skickas, aldrig vem man fått. Ämnet står i `index.html` och i KONTON.md. Inga notiser skickas i demoläge.
 - **Undantag:** par som inte får dra varandra. Man kan också välja att inga två personer får varandra.
 
+## Gissningsleken: Vem gav vad?
+`gissa.html` är en egen sida där var och en gissar på sin mobil vem som gav varje julklapp.
+1. Välj vem du är, tryck på ett paket och välj givare. Din egen klapp hänger du på Jag, den räknas inte.
+2. Lås in gissningarna.
+3. När alla klappar är öppnade trycker en person på **Fyll i facit** och får en kod på 6 tecken och en länk.
+4. Alla skriver koden (eller öppnar länken). Klapparna öppnas en i taget, och sedan visas antal rätt, vem som gav till vem och trådar mellan namnen.
+
+Facit kan också hämtas med koderna från lottningen (Fyll i facit → Hämta facit med koder). Det räcker med alla koder utom en, och paren visas inte för den som skriver in dem. Koderna sparas bara i den webbläsaren. Kräver https.
+
+Ingen server: gissningarna sparas bara i den egna webbläsaren. Facitkoden är ordningen på givarna packad i 30 bitar, varav 8 är en kontrollsumma som fångar felskrivningar. Kommer facit före inlåsningen sparas koden, men inget avslöjas. Namnen läses ur `data.js` (koden klarar högst 10 personer).
+
 ## Så fungerar det (ingen server)
 1. Öppna `admin.html`, fyll i info och deltagare och tryck **Gör lottningen**.
 2. Admin-sidan lottar och ger varje person en 4-siffrig PIN-kod. Varje persons resultat krypteras (AES-GCM med en nyckel som tas fram ur PIN + namn med PBKDF2 i 300 000 varv).
@@ -29,6 +40,7 @@ Det här räcker gott för en kompisgrupp. Men den som har allas koder (du) kan 
 | Fil | Vad |
 |---|---|
 | `index.html` | Själva sidan |
+| `gissa.html`, `gissa.css`, `gissa.js` | Gissningsleken |
 | `admin.html` | Lottning och koder |
 | `santa-crypto.js` | Kryptering och lottningsalgoritm (delas av båda) |
 | `data.js` | Krypterade resultat. Just nu en **demo** där alla koder är 1234 |
