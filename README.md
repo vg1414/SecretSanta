@@ -41,6 +41,7 @@ Det här räcker gott för en kompisgrupp. Men den som har allas koder (du) kan 
 |---|---|
 | `index.html` | Själva sidan |
 | `gissa.html`, `gissa.css`, `gissa.js` | Gissningsleken |
+| `bilder/gissa-dela.jpg` | Bilden som visas när länken till gissningsleken delas (ritas av `verktyg/skapa-delningsbild.js`) |
 | `admin.html` | Lottning och koder |
 | `santa-crypto.js` | Kryptering och lottningsalgoritm (delas av båda) |
 | `data.js` | Krypterade resultat. Just nu en **demo** där alla koder är 1234 |

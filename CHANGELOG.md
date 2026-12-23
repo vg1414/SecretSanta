@@ -19,3 +19,6 @@
 - Ny sida `gissa.html`: gissa vem som gav varje julklapp, lås in, skriv facitkoden och se klapparna öppnas en i taget. Visar antal rätt och vem som gav till vem.
 - Facit fylls i för hand och delas som en kod på 6 tecken eller en länk. Ingen server.
 - Facit kan även hämtas med lottningens koder, utan att paren visas. En kod får saknas.
+
+## 2026-12-23 (delning)
+- Bild, rubrik och text visas när länken till gissningsleken delas (WhatsApp, iMessage, Messenger).
